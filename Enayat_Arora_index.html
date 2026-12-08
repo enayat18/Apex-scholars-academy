@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Scholars Academy | Concept-First Coaching for Classes 9-12</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0F2942;
+      --navy-light: #1B3B5A;
+      --emerald: #10B981;
+      --emerald-dark: #059669;
+      --slate-bg: #F8FAFC;
+      --text-muted: #475569;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'DM Sans', system-ui, sans-serif;
+      color: #1E293B;
+      background-color: var(--slate-bg);
+    }
+    h1, h2, h3, h4, .navbar-brand {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+    .bg-navy { background-color: var(--navy); }
+    .text-navy { color: var(--navy); }
+    .btn-emerald {
+      background-color: var(--emerald);
+      border-color: var(--emerald);
+      color: #ffffff;
+      font-weight: 600;
+    }
+    .btn-emerald:hover {
+      background-color: var(--emerald-dark);
+      border-color: var(--emerald-dark);
+      color: #ffffff;
+    }
+    .hero-section {
+      background: linear-gradient(135deg, #0F2942 0%, #1B3B5A 100%);
+      color: #ffffff;
+      padding: 5rem 0 4.5rem;
+    }
+    .stat-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 1rem;
+    }
+    .course-card {
+      border: 1px solid #E2E8F0;
+      border-radius: 1rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .course-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(15, 41, 66, 0.08);
+    }
+    .badge-soft {
+      background-color: #D1FAE5;
+      color: #065F46;
+      font-weight: 600;
+    }
+    .filter-pill.active {
+      background-color: var(--navy) !important;
+      color: #ffffff !important;
+      border-color: var(--navy) !important;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar (Text-only brand header per guidelines — no invented logo) -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-navy sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4" href="#home">
+        Apex Scholars <span style="color: var(--emerald);">Academy</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses &amp; Batches</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">Reviews &amp; FAQ</a></li>
+          <li class="nav-item mt-2 mt-lg-0">
+            <a class="btn btn-emerald btn-sm px-3 py-2 rounded-pill" href="#contact">Book Free Demo</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <span class="badge rounded-pill text-bg-light text-navy px-3 py-2 mb-3 fw-semibold">
+            Admissions Open &bull; 2026–27 Academic Session
+          </span>
+          <h1 class="display-5 fw-bold mb-3">
+            Concept-First Coaching for Classes 9–12 Mathematics, Accountancy &amp; Economics.
+          </h1>
+          <p class="lead text-white-50 mb-4">
+            Personal attention in small neighborhood batches of 12 students. Weekly chapter assessments, clear doubt-resolution sessions, and board-focused exam strategy.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#contact" class="btn btn-emerald btn-lg rounded-pill px-4">Book a Free Trial Class</a>
+            <a href="#courses" class="btn btn-outline-light btn-lg rounded-pill px-4">Explore Batches &amp; Fees</a>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="stat-card p-4">
+            <h2 class="h5 fw-bold mb-3 text-white">Why Parents Trust Apex Scholars</h2>
+            <div class="row g-3">
+              <div class="col-6">
+                <div class="p-3 rounded-3 bg-white text-navy h-100">
+                  <div class="fs-3 fw-bold" style="color: var(--emerald-dark);">12 Max</div>
+                  <div class="small text-secondary">Students per batch for personal focus</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-3 rounded-3 bg-white text-navy h-100">
+                  <div class="fs-3 fw-bold" style="color: var(--emerald-dark);">96%</div>
+                  <div class="small text-secondary">Students scored 85%+ in 2026 Boards</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-3 rounded-3 bg-white text-navy h-100">
+                  <div class="fs-3 fw-bold" style="color: var(--emerald-dark);">Weekly</div>
+                  <div class="small text-secondary">Graded concept tests &amp; parent updates</div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-3 rounded-3 bg-white text-navy h-100">
+                  <div class="fs-3 fw-bold" style="color: var(--emerald-dark);">8+ Yrs</div>
+                  <div class="small text-secondary">CBSE &amp; ISC classroom experience</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="py-5 bg-white border-bottom">
+    <div class="container py-3">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-5">
+          <p class="text-uppercase fw-bold small mb-1" style="color: var(--emerald-dark);">About Our Center</p>
+          <h2 class="fw-bold text-navy mb-3">Built to Replace Crowded Coaching Halls with Real Mentorship.</h2>
+          <p class="text-secondary">
+            Started by educator Vikramaditya Kapoor (M.Com, B.Ed), Apex Scholars Academy helps school students move beyond rote memorization. We focus on deep conceptual clarity, step-by-step problem solving, and exam-time confidence.
+          </p>
+          <p class="text-secondary mb-0">
+            Every Sunday, parents receive a concise performance card highlighting chapter completion, test scores, and specific topics scheduled for revision.
+          </p>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="row g-3">
+            <div class="col-md-4">
+              <div class="p-4 rounded-4 bg-light h-100 border">
+                <h3 class="h6 fw-bold text-navy">1. Diagnostic Baseline</h3>
+                <p class="small text-secondary mb-0">Every new student starts with a gentle 20-minute topic check so we spot foundational gaps early.</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="p-4 rounded-4 bg-light h-100 border">
+                <h3 class="h6 fw-bold text-navy">2. Structured Notes</h3>
+                <p class="small text-secondary mb-0">Printed chapter booklets with NCERT solutions, case-study questions, and past 10-year board problems.</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="p-4 rounded-4 bg-light h-100 border">
+                <h3 class="h6 fw-bold text-navy">3. Dedicated Doubt Clinics</h3>
+                <p class="small text-secondary mb-0">Extra Saturday 1-on-1 doubt hours at no extra cost before unit tests and board exams.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses & Batches Section -->
+  <section id="courses" class="py-5">
+    <div class="container py-3">
+      <div class="text-center mb-4">
+        <p class="text-uppercase fw-bold small mb-1" style="color: var(--emerald-dark);">Academic Programs</p>
+        <h2 class="fw-bold text-navy">Courses, Timings &amp; Transparent Fees</h2>
+        <p class="text-secondary mx-auto" style="max-width: 600px;">Filter programs by grade level to check batch schedules and reserve a complimentary trial class.</p>
+      </div>
+
+      <!-- Interactive Filter Pills -->
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+        <button class="btn btn-outline-secondary rounded-pill px-4 btn-sm filter-pill active" data-course-filter="all">All Programs</button>
+        <button class="btn btn-outline-secondary rounded-pill px-4 btn-sm filter-pill" data-course-filter="foundation">Classes 9–10</button>
+        <button class="btn btn-outline-secondary rounded-pill px-4 btn-sm filter-pill" data-course-filter="senior">Classes 11–12</button>
+        <button class="btn btn-outline-secondary rounded-pill px-4 btn-sm filter-pill" data-course-filter="revision">Board Sprints</button>
+      </div>
+
+      <div class="row g-4" id="course-list">
+        <div class="col-md-6 col-lg-4 course-item" data-group="foundation">
+          <div class="card course-card h-100 p-4 bg-white">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge badge-soft rounded-pill px-3 py-1">Classes 9 &amp; 10</span>
+              <span class="fw-bold text-navy">&#8377;3,200/mo</span>
+            </div>
+            <h3 class="h5 fw-bold text-navy mt-2">Mathematics &amp; Science Foundation</h3>
+            <p class="small text-secondary">Strong NCERT mastery for CBSE &amp; ICSE students with weekly chapter worksheets and Olympiad-style practice.</p>
+            <ul class="small text-secondary ps-3 mb-4">
+              <li>Schedule: Mon, Wed, Fri (4:00 PM – 5:30 PM)</li>
+              <li>Includes printed formula sheets &amp; tests</li>
+              <li>Batch Cap: 12 students</li>
+            </ul>
+            <a href="#contact" onclick="selectCourse('Classes 9-10 Math & Science')" class="btn btn-outline-dark btn-sm rounded-pill mt-auto">Book Demo for This Batch</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 course-item" data-group="senior">
+          <div class="card course-card h-100 p-4 bg-white">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge badge-soft rounded-pill px-3 py-1">Classes 11 &amp; 12</span>
+              <span class="fw-bold text-navy">&#8377;4,500/mo</span>
+            </div>
+            <h3 class="h5 fw-bold text-navy mt-2">Accountancy &amp; Economics Mastery</h3>
+            <p class="small text-secondary">Comprehensive coverage of Financial Accounting, Microeconomics, Macroeconomics, and Indian Economic Development.</p>
+            <ul class="small text-secondary ps-3 mb-4">
+              <li>Schedule: Tue, Thu, Sat (5:30 PM – 7:15 PM)</li>
+              <li>Case-study &amp; numerical workbook included</li>
+              <li>Batch Cap: 12 students</li>
+            </ul>
+            <a href="#contact" onclick="selectCourse('Classes 11-12 Accountancy & Economics')" class="btn btn-outline-dark btn-sm rounded-pill mt-auto">Book Demo for This Batch</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 course-item" data-group="senior">
+          <div class="card course-card h-100 p-4 bg-white">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge badge-soft rounded-pill px-3 py-1">Classes 11 &amp; 12</span>
+              <span class="fw-bold text-navy">&#8377;4,000/mo</span>
+            </div>
+            <h3 class="h5 fw-bold text-navy mt-2">Core &amp; Applied Mathematics</h3>
+            <p class="small text-secondary">Step-by-step mastery of Calculus, Matrices, Probability, and Financial Mathematics for Boards &amp; CUET.</p>
+            <ul class="small text-secondary ps-3 mb-4">
+              <li>Schedule: Mon, Wed, Fri (5:45 PM – 7:15 PM)</li>
+              <li>Bi-weekly timed paper drills</li>
+              <li>Batch Cap: 10 students</li>
+            </ul>
+            <a href="#contact" onclick="selectCourse('Classes 11-12 Core/Applied Math')" class="btn btn-outline-dark btn-sm rounded-pill mt-auto">Book Demo for This Batch</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 course-item" data-group="revision">
+          <div class="card course-card h-100 p-4 bg-white">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-warning-subtle text-dark rounded-pill px-3 py-1">6-Week Sprint</span>
+              <span class="fw-bold text-navy">&#8377;2,800 total</span>
+            </div>
+            <h3 class="h5 fw-bold text-navy mt-2">Pre-Board Mock &amp; Paper Analysis</h3>
+            <p class="small text-secondary">8 full-length simulated board exams with line-by-line marking scheme review and answer-presentation coaching.</p>
+            <ul class="small text-secondary ps-3 mb-4">
+              <li>Schedule: Weekends (10:00 AM – 1:30 PM)</li>
+              <li>Individual error-log feedback sheets</li>
+              <li>Open to Classes 10 &amp; 12</li>
+            </ul>
+            <a href="#contact" onclick="selectCourse('Pre-Board Mock Test Sprint')" class="btn btn-outline-dark btn-sm rounded-pill mt-auto">Reserve Mock Seat</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 course-item" data-group="revision">
+          <div class="card course-card h-100 p-4 bg-white">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge bg-warning-subtle text-dark rounded-pill px-3 py-1">Entrance Prep</span>
+              <span class="fw-bold text-navy">&#8377;3,500/mo</span>
+            </div>
+            <h3 class="h5 fw-bold text-navy mt-2">CUET (UG) Commerce &amp; Quant Bridge</h3>
+            <p class="small text-secondary">MCQ speed-building and conceptual drilling aligned with NCERT domain subjects and general aptitude.</p>
+            <ul class="small text-secondary ps-3 mb-4">
+              <li>Schedule: Sat &amp; Sun (3:30 PM – 5:30 PM)</li>
+              <li>20+ computer-style practice sets</li>
+              <li>Batch Cap: 12 students</li>
+            </ul>
+            <a href="#contact" onclick="selectCourse('CUET UG Commerce & Quant Bridge')" class="btn btn-outline-dark btn-sm rounded-pill mt-auto">Book Demo for This Batch</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 course-item" data-group="foundation">
+          <div class="card course-card h-100 p-4 bg-white">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="badge badge-soft rounded-pill px-3 py-1">1-on-1 Add-On</span>
+              <span class="fw-bold text-navy">&#8377;900 / session</span>
+            </div>
+            <h3 class="h5 fw-bold text-navy mt-2">Targeted Chapter Remediation</h3>
+            <p class="small text-secondary">Flexible 90-minute individualized sessions for students catching up on tricky chapters before school exams.</p>
+            <ul class="small text-secondary ps-3 mb-4">
+              <li>Schedule: By appointment (Mon–Sat)</li>
+              <li>Customized worksheet packet</li>
+              <li>Available offline or online</li>
+            </ul>
+            <a href="#contact" onclick="selectCourse('1-on-1 Chapter Remediation')" class="btn btn-outline-dark btn-sm rounded-pill mt-auto">Request Slot</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials & FAQ Accordion -->
+  <section id="faq" class="py-5 bg-white border-top border-bottom">
+    <div class="container py-3">
+      <div class="row g-5">
+        <div class="col-lg-6">
+          <p class="text-uppercase fw-bold small mb-1" style="color: var(--emerald-dark);">Student &amp; Parent Feedback</p>
+          <h2 class="fw-bold text-navy mb-4">Real Progress, Measurable Results</h2>
+
+          <div class="card border-0 bg-light rounded-4 p-4 mb-3">
+            <p class="mb-2 text-dark">"My son's Accountancy score jumped from 64% in pre-boards to 94% in the CBSE finals. The weekly parent updates kept us completely informed without micromanaging him."</p>
+            <small class="fw-bold text-navy">&mdash; Mrs. Sunita Verma, Parent (Class 12)</small>
+          </div>
+          <div class="card border-0 bg-light rounded-4 p-4">
+            <p class="mb-2 text-dark">"Because there are only 10–12 of us in class, I never felt hesitant asking basic doubts in Economics graphs and Calculus. Easily the best tutoring experience I've had."</p>
+            <small class="fw-bold text-navy">&mdash; Kabir Malhotra, Class 12 Student (96% Aggregate)</small>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <p class="text-uppercase fw-bold small mb-1" style="color: var(--emerald-dark);">Common Questions</p>
+          <h2 class="fw-bold text-navy mb-4">Frequently Asked Questions</h2>
+
+          <div class="accordion" id="academyFaq">
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                  Can my child attend a demo class before enrolling?
+                </button>
+              </h3>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#academyFaq">
+                <div class="accordion-body small text-secondary">
+                  Yes! Every student is welcome to attend two complimentary trial classes so both the student and parents can evaluate teaching style and comfort level before paying any fee.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  Are study materials and practice papers included in the fee?
+                </button>
+              </h3>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#academyFaq">
+                <div class="accordion-body small text-secondary">
+                  Yes, all printed chapter summaries, formula handbooks, and weekly test papers are included in the monthly tuition with zero hidden charges.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                  What happens if a student misses a class due to illness or school events?
+                </button>
+              </h3>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#academyFaq">
+                <div class="accordion-body small text-secondary">
+                  Students can cover missed topics during our Saturday Doubt &amp; Backup Clinic and receive full class notes immediately so they never fall behind.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Demo Booking Form -->
+  <section id="contact" class="py-5">
+    <div class="container py-3">
+      <div class="row g-5">
+        <div class="col-lg-5">
+          <p class="text-uppercase fw-bold small mb-1" style="color: var(--emerald-dark);">Visit or Book a Trial</p>
+          <h2 class="fw-bold text-navy mb-3">Schedule a Free Demo Class</h2>
+          <p class="text-secondary">
+            Fill out the quick form to book two complimentary trial sessions or speak directly with our academic coordinator about batch availability.
+          </p>
+
+          <div class="bg-white rounded-4 border p-4 mt-4">
+            <div class="mb-3">
+              <div class="small text-uppercase fw-bold text-secondary">Center Address</div>
+              <div class="fw-medium text-navy">2nd Floor, SCO 24, Sector 18 Market, Chandigarh 160018</div>
+            </div>
+            <div class="mb-3">
+              <div class="small text-uppercase fw-bold text-secondary">Counseling &amp; Class Hours</div>
+              <div class="fw-medium text-navy">Monday – Saturday: 3:30 PM – 8:30 PM</div>
+            </div>
+            <div>
+              <div class="small text-uppercase fw-bold text-secondary">Direct Contact</div>
+              <div class="fw-medium">
+                <a href="tel:+919814056789" class="text-navy text-decoration-underline">+91 98140 56789</a> &bull;
+                <a href="mailto:admissions@apexscholars.in" class="text-navy text-decoration-underline">admissions@apexscholars.in</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <form id="demo-form" class="bg-white rounded-4 border p-4 p-md-5 shadow-sm" novalidate>
+            <h3 class="h4 fw-bold text-navy mb-4">Trial Session Registration</h3>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="studentName" class="form-label small fw-bold text-secondary">Student Name *</label>
+                <input type="text" class="form-control" id="studentName" required placeholder="e.g., Riya Sen" />
+              </div>
+              <div class="col-md-6">
+                <label for="parentPhone" class="form-label small fw-bold text-secondary">Parent / Student Phone *</label>
+                <input type="tel" class="form-control" id="parentPhone" required placeholder="e.g., 98140 00000" />
+              </div>
+              <div class="col-md-6">
+                <label for="courseSelect" class="form-label small fw-bold text-secondary">Program of Interest *</label>
+                <select class="form-select" id="courseSelect" required>
+                  <option value="">Choose a program...</option>
+                  <option value="Classes 9-10 Math & Science">Classes 9–10 Math &amp; Science</option>
+                  <option value="Classes 11-12 Accountancy & Economics">Classes 11–12 Accountancy &amp; Economics</option>
+                  <option value="Classes 11-12 Core/Applied Math">Classes 11–12 Core / Applied Math</option>
+                  <option value="Pre-Board Mock Test Sprint">Pre-Board Mock Test Sprint</option>
+                  <option value="CUET UG Commerce & Quant Bridge">CUET (UG) Commerce &amp; Quant Bridge</option>
+                  <option value="1-on-1 Chapter Remediation">1-on-1 Chapter Remediation</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label for="slotSelect" class="form-label small fw-bold text-secondary">Preferred Demo Day *</label>
+                <select class="form-select" id="slotSelect" required>
+                  <option value="Weekday Evening (4:00 PM - 6:00 PM)">Weekday Evening (4:00 PM – 6:00 PM)</option>
+                  <option value="Weekday Late (6:00 PM - 7:30 PM)">Weekday Late (6:00 PM – 7:30 PM)</option>
+                  <option value="Saturday Afternoon (3:30 PM - 5:30 PM)">Saturday Afternoon (3:30 PM – 5:30 PM)</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="studentGoals" class="form-label small fw-bold text-secondary">Board (CBSE/ISC) &amp; Specific Goals</label>
+                <textarea class="form-control" id="studentGoals" rows="3" placeholder="e.g., CBSE Class 12 Commerce, looking for strong support in Accountancy cash flow & ratio analysis..."></textarea>
+              </div>
+            </div>
+
+            <div id="demo-error" class="alert alert-danger mt-3 d-none small" role="alert"></div>
+            <div id="demo-success" class="alert alert-success mt-3 d-none small" role="alert"></div>
+
+            <button type="submit" class="btn btn-emerald rounded-pill px-5 py-2 mt-4">Confirm Free Demo Slot</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy text-white-50 py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small">
+      <div class="text-white fw-bold">Apex Scholars Academy</div>
+      <div class="d-flex gap-4">
+        <a href="#home" class="text-white-50 text-decoration-none">Home</a>
+        <a href="#about" class="text-white-50 text-decoration-none">About</a>
+        <a href="#courses" class="text-white-50 text-decoration-none">Courses</a>
+        <a href="#contact" class="text-white-50 text-decoration-none">Book Demo</a>
+      </div>
+      <div>&copy; 2026 Apex Scholars Academy. Website built by Enayat Arora.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Course Filter Logic
+    const filterPills = document.querySelectorAll('.filter-pill');
+    const courseCards = document.querySelectorAll('.course-item');
+
+    filterPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        const filter = pill.getAttribute('data-course-filter');
+        filterPills.forEach(p => p.classList.remove('active'));
+        pill.classList.add('active');
+
+        courseCards.forEach(card => {
+          const group = card.getAttribute('data-group');
+          if (filter === 'all' || group === filter) {
+            card.classList.remove('d-none');
+          } else {
+            card.classList.add('d-none');
+          }
+        });
+      });
+    });
+
+    // Helper to pre-select course from batch cards
+    function selectCourse(courseValue) {
+      const select = document.getElementById('courseSelect');
+      select.value = courseValue;
+    }
+
+    // Demo Booking Form Validation & Feedback
+    const demoForm = document.getElementById('demo-form');
+    const demoError = document.getElementById('demo-error');
+    const demoSuccess = document.getElementById('demo-success');
+
+    demoForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      demoError.classList.add('d-none');
+      demoSuccess.classList.add('d-none');
+
+      const student = document.getElementById('studentName').value.trim();
+      const phone = document.getElementById('parentPhone').value.trim();
+      const course = document.getElementById('courseSelect').value;
+      const slot = document.getElementById('slotSelect').value;
+
+      if (!student || !phone || !course) {
+        demoError.textContent = 'Please enter the student name, phone number, and select a program to book your free demo.';
+        demoError.classList.remove('d-none');
+        return;
+      }
+
+      demoSuccess.innerHTML = `<strong>Demo Slot Requested!</strong> Thank you, <strong>${student}</strong>. We have reserved a tentative trial slot for <strong>${course}</strong> (${slot}) and will confirm via call/WhatsApp on <strong>${phone}</strong>.`;
+      demoSuccess.classList.remove('d-none');
+      demoForm.reset();
+    });
+  </script>
+</body>
+</html>
